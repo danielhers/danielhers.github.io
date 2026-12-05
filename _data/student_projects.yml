@@ -2,7 +2,7 @@
   title: AMAI — Household simulators that retain facts and constraints
   status: open
   levels:
-  - Bachelor Project
+  - BSc project
   topics:
   - Dialogue
   - Food and behaviour
@@ -31,7 +31,7 @@
   title: CuRe — Evidence-grounded summaries of historical novels
   status: open
   levels:
-  - Bachelor Project
+  - BSc project
   topics:
   - Literature
   - Retrieval
@@ -61,7 +61,7 @@
   title: DETECT — When does retrieved evidence mislead legal language models?
   status: open
   levels:
-  - Bachelor Project
+  - BSc project
   topics:
   - Law
   - Retrieval
@@ -91,7 +91,7 @@
   title: XHAILe — Legal chatbots that follow rules across a conversation
   status: open
   levels:
-  - Bachelor Project
+  - BSc project
   topics:
   - Law
   - Dialogue
@@ -117,3 +117,33 @@
     **Starting points**
 
     [XHAILe project](https://di.ku.dk/english/research/research-projects/xhaile/) · [Chalkidis et al. (2026), Hybrid AI for Explainable and Accurate Conversational Agents in eGovernment](https://arxiv.org/abs/2608.01346)
+- id: legal-textbook-genre
+  title: What makes a legal textbook chapter read like a textbook?
+  status: open
+  levels:
+  - BSc project
+  - MSc thesis
+  topics:
+  - Law
+  - Genre analysis
+  question: When a textbook, a casebook and a scholarly article discuss the same legal rule, how do they use cases and examples to explain it to their readers?
+  description: |-
+    **BSc project**
+
+    Choose one topic in EU law and compare a small set of textbook passages with casebook passages or articles on the same topic. Mark where each passage defines a concept, states a rule, interprets a judgment, works through an example or asks the reader to apply the rule. Compare the order of these moves. For example, does the author explain the rule before introducing a case, or ask the reader to infer the rule from the judgment?
+
+    **MSc extension**
+
+    Develop an annotation guide, check how consistently two readers can apply it, and use it to compare human-written and model-generated textbook passages on matched topics. Examine which teaching moves the model reproduces, where it misuses them and whether the pattern holds on a second topic.
+
+    **Deliverable**
+
+    An annotated sample, a reproducible comparison and an analysis of passages that are hard to classify. We will agree on texts you can access and on the scope before the project starts.
+
+    **Potential co-supervision**
+
+    Daniel Hershcovich, potentially with [Shanshan Xu](https://di.ku.dk/english/staff/?pure=en%2Fpersons%2F917726), subject to agreement.
+
+    **Starting point**
+
+    The [ALIKE project](https://jura.ku.dk/icourts/research/alike/) studies how to generate EU law textbooks from authoritative legal sources.

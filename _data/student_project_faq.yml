@@ -5,19 +5,25 @@
 
     Use your KU email and include:
 
-    - Your programme, relevant courses, technical skills and previous project experience.
+    - Your degree programme and project type (BSc project, MSc thesis, POCS or PREP), relevant courses, technical skills and previous project experience.
     - The project or research question that interests you and why you want to work on it.
-    - Your group members, if known. Where appropriate, try to form a group early.
+    - Whether you plan to work individually or in a group. If you already have a group, introduce the other members.
     - Your preferred supervision language, ambitions (including any publication hopes) and planned time commitment.
     - Your intended blocks, actual start and end dates, ECTS and contract deadline.
 
-    Supervision depends on capacity. If you are having trouble finding a supervisor, contact your section’s project representative with a short summary of your interests and whom you have approached.
+    The proposals give starting points for discussion. If you want to develop a BSc idea into an MSc thesis, suggest the additional research question you would investigate and how you would evaluate it. Supervision depends on capacity. If you are having trouble finding a supervisor, ask your programme’s project contact or study guidance for advice.
 
     [CoAStaL research group](https://coastalcph.github.io/) · [Daniel’s research and publications](/#publications)
+- id: preparation
+  title: What should I do before starting a thesis?
+  description: |-
+    If your programme allows it, I recommend doing a [Project Outside the Course Scope (POCS)](https://www.ku.dk/fileadmin/site-2596/Studieordninger/Science/EN_Faelles_del.pdf#page=32) before your BSc project or MSc thesis. MSc students can also take a [Thesis Preparation Project (PREP)](https://www.ku.dk/fileadmin/site-2596/Studieordninger/Science/EN_Faelles_del.pdf#page=36). We can use the project to read the closest papers, try a method on a small sample and see which questions are feasible for the thesis. Mention this in your first email so we can plan both stages.
+
+    I recommend the public materials from Princeton’s [Empirical Research Methods for CS](https://humans.cs.princeton.edu/teaching/spring2026_empirical_methods.html). The sessions on experiments and benchmarks can help you decide what to compare and what evidence would answer your question.
 - id: registration
   title: Where can I find the contract, deadlines and exam requirements?
   description: |-
-    Check your programme’s current study-information pages on [KUnet](https://kunet.ku.dk/), the relevant [course description](https://kurser.ku.dk/) and the announcements in your semester’s bachelor-project Absalon room.
+    Check the BSc project or MSc thesis guidance for your degree programme on [KUnet](https://kunet.ku.dk/) and the relevant [course description](https://kurser.ku.dk/). For a BSc project, also check the announcements in your semester’s bachelor-project Absalon room.
 
     Confirm the ECTS, project dates, contract deadline, submission procedure and examination requirements. Develop the scope and contract with your intended supervisor, and follow the programme’s instructions for approval and submission. Your programme’s study administration or study guidance can answer administrative questions.
 - id: background

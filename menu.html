@@ -18,13 +18,3 @@
 </p>
 
 <hr>
-
-<script>
-(function () {
-    // Remove the expired CuRe PhD announcement from the news list.
-    document.querySelectorAll('#newsList .news-list a[href="https://employment.ku.dk/phd/?show=167227"]').forEach(function (link) {
-        const newsItem = link.closest('li');
-        if (newsItem) newsItem.remove();
-    });
-})();
-</script>
