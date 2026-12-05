@@ -1,0 +1,72 @@
+---
+layout: null
+permalink: /student-projects/
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NLP student projects · Daniel Hershcovich</title>
+  <meta name="description" content="Natural language processing student projects with Daniel Hershcovich at the University of Copenhagen, including research questions, starting papers and supervision guidance.">
+  <link rel="stylesheet" href="./catalogue.css">
+  <script src="./catalogue.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to project ideas</a>
+  <header class="site-header">
+    <nav class="shell" aria-label="Site">
+      <a href="{{ '/' | relative_url }}">Daniel Hershcovich</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      {% if site.data.student_project_info.term %}<p class="term">{{ site.data.student_project_info.term | escape }}</p>{% endif %}
+      <h1>NLP student projects</h1>
+      <div class="overview">{{ site.data.student_project_info.description | markdownify }}</div>
+    </div>
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Project ideas</h2>
+      <div id="project-filters" hidden>
+        <fieldset>
+          <legend>Filter by topic</legend>
+          <div id="topic-choices"></div>
+        </fieldset>
+        <p class="filter-status" role="status" id="project-count"></p>
+      </div>
+      <div class="project-board">
+        {% assign projects = site.data.student_projects | where: 'status', 'open' %}
+        {% assign all_levels = projects | map: 'levels' | join: '|' | split: '|' | uniq %}
+        {% for project in projects %}
+        <article class="project-card" id="{{ project.id | escape }}" data-topics="{{ project.topics | jsonify | escape }}">
+          {% if project.topics.size > 0 %}<p class="topics">{{ project.topics | join: ' · ' | escape }}</p>{% endif %}
+          <h3><a class="project-link" href="#{{ project.id | escape }}">{{ project.title | escape }}</a></h3>
+          {% if all_levels.size > 1 and project.levels.size > 0 %}<p class="levels">{{ project.levels | join: ' · ' | escape }}</p>{% endif %}
+          {% if project.question %}<p class="question">{{ project.question | escape }}</p>{% endif %}
+          <details class="project-details">
+            <summary>Project details<span class="visually-hidden"> for {{ project.title | escape }}</span></summary>
+            <div class="prose">{{ project.description | markdownify }}</div>
+          </details>
+        </article>
+        {% else %}
+        <p>No project ideas are currently open.</p>
+        {% endfor %}
+      </div>
+    </section>
+    <section id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently asked questions</h2>
+      {% for entry in site.data.student_project_faq %}
+      <details class="faq-item" id="{{ entry.id | escape }}">
+        <summary>{{ entry.title | escape }}</summary>
+        <div class="prose">{{ entry.description | markdownify }}</div>
+      </details>
+      {% endfor %}
+    </section>
+  </main>
+  <footer class="shell">
+    <a href="{{ '/' | relative_url }}">Daniel Hershcovich’s website</a>
+    <span>Catalogue adapted from <a href="https://diku-dk.github.io/image-website/student-projects/">DIKU IMAGE</a>.</span>
+  </footer>
+</body>
+</html>

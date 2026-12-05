@@ -1,0 +1,119 @@
+- id: amai
+  title: AMAI — Household simulators that retain facts and constraints
+  status: open
+  levels:
+  - Bachelor Project
+  topics:
+  - Dialogue
+  - Food and behaviour
+  question: When an LLM simulates a household over several turns, does it preserve the evidence it was given?
+  description: |-
+    **Bachelor project**
+
+    Build on AMAI's household food-waste scenario work. Compare ordinary conversation history with structured memory or an explicit consistency check. On a bounded set of scenarios, track whether routines, constraints and reasons for waste survive follow-up questions. Distinguish contradictions and omissions from compatible elaboration: a changed primary label is not automatically a factual error.
+
+    **Deliverable**
+
+    A reproducible comparison, a small manually checked evaluation set and an analysis of failure cases. This is a simulation/evaluation project—not recipe generation or a new household intervention study. Agree access to existing material with the team.
+
+    **Potential co-supervision**
+
+    Yuchen Yang (AMAI), with Daniel Hershcovich. Availability and final scope are subject to agreement.
+
+    **Useful background**
+
+    Python, NLP/ML and an interest in behavioural modelling.
+
+    **Starting points**
+
+    [AMAI project](https://amai-experiment.github.io/) · [Yang et al. (2026), Diagnosing Empirical Target Retention in Multi-Turn LLM Scenario Construction for Household Food Waste](https://openreview.net/forum?id=tWp7zcmBf8)
+- id: cure
+  title: CuRe — Evidence-grounded summaries of historical novels
+  status: open
+  levels:
+  - Bachelor Project
+  topics:
+  - Literature
+  - Retrieval
+  question: Can language models summarise a novel without inventing events or losing important characters and
+    cultural context?
+  description: |-
+    **Bachelor project**
+
+    Build on NOVELSUM using a manageable subset of Danish/Norwegian historical fiction. Compare direct long-context summarisation with retrieval of supporting passages or structured event notes. Evaluate factual consistency, character/event coverage and preservation of the setting; examine where automatic or LLM-based judges disagree with manual checks. Agree the texts and evaluation rubric with the team.
+
+    **Deliverable**
+
+    A focused comparison with evidence-linked error analysis. No large-scale model training or new full-corpus annotation is required; agree data access and a realistic manual-evaluation workload at the start.
+
+    **Potential co-supervision**
+
+    Alexander Conroy (CuRe), with Daniel Hershcovich. Jens Bjerring-Hansen could contribute literary expertise. Availability and final scope are subject to agreement.
+
+    **Useful background**
+
+    Python/NLP; Danish or Norwegian reading ability is useful for checking source passages.
+
+    **Starting points**
+
+    [CuRe project](https://culturalreasoning.github.io/) · [Al-Laith et al., NOVELSUM: Evaluating Long-Form Summary Generation for Historical Scandinavian Novels (LREC 2026)](https://aclanthology.org/2026.lrec-1.780/)
+- id: detect
+  title: DETECT — When does retrieved evidence mislead legal language models?
+  status: open
+  levels:
+  - Bachelor Project
+  topics:
+  - Law
+  - Retrieval
+  question: How robust is legal question answering when retrieved documents are irrelevant, conflicting or
+    out of date?
+  description: |-
+    **Bachelor project**
+
+    Choose one bounded legal-QA task with reference answers. Add controlled distractors or explicitly labelled synthetic changes to the retrieved context, keeping the questions and model fixed. Compare ordinary retrieval with one mitigation, such as reranking or relevance filtering. Measure answer correctness, citation support and sensitivity to the type and position of distracting evidence.
+
+    **Deliverable**
+
+    A compact robustness benchmark and a reproducible baseline-versus-mitigation comparison. This is an evaluation study, not a legal-advice service. Dataset choice and legal validation must be agreed with the team.
+
+    **Potential co-supervision**
+
+    Claire Barale (DETECT), with Daniel Hershcovich. Availability and final scope are subject to agreement.
+
+    **Useful background**
+
+    Python, NLP/information retrieval and careful experimental design.
+
+    **Starting points**
+
+    [DETECT in Daniel's project overview](https://danielhers.github.io/#projects) · [Claire's research](https://www.clairebarale.com/) · [Related benchmark: Abtout, Delaunay & Rakoczy (2026), Evaluating RAG for French immigration law](https://arxiv.org/abs/2607.24449)
+- id: xhaile
+  title: XHAILe — Legal chatbots that follow rules across a conversation
+  status: open
+  levels:
+  - Bachelor Project
+  topics:
+  - Law
+  - Dialogue
+  question: Can a chatbot handle missing information, corrections and paraphrases while following an explicit
+    administrative procedure?
+  description: |-
+    **Bachelor project**
+
+    Use one existing rule model from XHAILe/CHAI and a small set of synthetic cases. Compare an LLM-only or retrieval-based assistant with a rule-guided version. Test whether it asks for missing facts, updates its state after corrections and explains the resulting steps consistently with the encoded rules. Focus on dialogue behaviour rather than formalising an entire new area of law.
+
+    **Deliverable**
+
+    A multi-turn test suite and an evaluation of state accuracy, rule compliance and explanation fidelity. Use synthetic cases rather than real applicants' personal data; agree prototype access with the team.
+
+    **Potential co-supervision**
+
+    Julien Delaunay (XHAILe), with Daniel Hershcovich. Amogh Raina may contribute implementation expertise. Availability and final scope are subject to agreement.
+
+    **Useful background**
+
+    Python, NLP and an interest in structured representations or logic.
+
+    **Starting points**
+
+    [XHAILe project](https://di.ku.dk/english/research/research-projects/xhaile/) · [Chalkidis et al. (2026), Hybrid AI for Explainable and Accurate Conversational Agents in eGovernment](https://arxiv.org/abs/2608.01346)

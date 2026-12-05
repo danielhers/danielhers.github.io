@@ -1,0 +1,31 @@
+- id: contact
+  title: How do I choose a project and approach a supervisor?
+  description: |-
+    Aim to contact potential supervisors at least three weeks before your contract deadline, preferably sooner. This gives you time to discuss the project and agree on a scope. Read the proposal, look at the supervisor’s research and try one of the linked papers. A question about the project is a good way to start the conversation.
+
+    Use your KU email and include:
+
+    - Your programme, relevant courses, technical skills and previous project experience.
+    - The project or research question that interests you and why you want to work on it.
+    - Your group members, if known. Where appropriate, try to form a group early.
+    - Your preferred supervision language, ambitions (including any publication hopes) and planned time commitment.
+    - Your intended blocks, actual start and end dates, ECTS and contract deadline.
+
+    Supervision depends on capacity. If you are having trouble finding a supervisor, contact your section’s project representative with a short summary of your interests and whom you have approached.
+
+    [CoAStaL research group](https://coastalcph.github.io/) · [Daniel’s research and publications](/#publications)
+- id: registration
+  title: Where can I find the contract, deadlines and exam requirements?
+  description: |-
+    Check your programme’s current study-information pages on [KUnet](https://kunet.ku.dk/), the relevant [course description](https://kurser.ku.dk/) and the announcements in your semester’s bachelor-project Absalon room.
+
+    Confirm the ECTS, project dates, contract deadline, submission procedure and examination requirements. Develop the scope and contract with your intended supervisor, and follow the programme’s instructions for approval and submission. Your programme’s study administration or study guidance can answer administrative questions.
+- id: background
+  title: What background is useful?
+  description: |-
+    Each proposal lists the background most relevant to that project. The following resources are useful across several topics.
+
+    - [Natural Language Processing (NDAK18000U)](https://kurser.ku.dk/course/ndak18000u)
+    - [Advanced Topics in Natural Language Processing (NDAK19001U)](https://kurser.ku.dk/course/ndak19001u)
+    - [Hugging Face LLM Course](https://huggingface.co/learn/nlp-course)
+    - Software libraries: [vLLM](https://github.com/vllm-project/vllm) and [PyTorch](https://github.com/pytorch/pytorch)
