@@ -18,8 +18,6 @@
   title: What should I do before starting a thesis?
   description: |-
     If your programme allows it, I recommend doing a [Project Outside the Course Scope (POCS)](https://www.ku.dk/fileadmin/site-2596/Studieordninger/Science/EN_Faelles_del.pdf#page=32) before your BSc project or MSc thesis. MSc students can also take a [Thesis Preparation Project (PREP)](https://www.ku.dk/fileadmin/site-2596/Studieordninger/Science/EN_Faelles_del.pdf#page=36). We can use the project to read the closest papers, try a method on a small sample and see which questions are feasible for the thesis. Mention this in your first email so we can plan both stages.
-
-    I recommend the public materials from Princeton’s [Empirical Research Methods for CS](https://humans.cs.princeton.edu/teaching/spring2026_empirical_methods.html). The sessions on experiments and benchmarks can help you decide what to compare and what evidence would answer your question.
 - id: registration
   title: Where can I find the contract, deadlines and exam requirements?
   description: |-
@@ -29,7 +27,14 @@
 - id: background
   title: What background is useful?
   description: |-
-    Each proposal lists the background most relevant to that project. The following resources are useful across several topics.
+    Each proposal lists the background most relevant to that project.
+
+    **Research methods**
+
+    - For MSc students, I recommend DIKU’s [Empirical Research Methods in Computer Science (NDAK25001U)](https://kurser.ku.dk/course/NDAK25001U). It covers how to frame a research question, choose a method and judge what conclusions the evidence supports.
+    - For independent study at BSc or MSc level, I recommend Princeton’s [Empirical Research Methods for CS](https://humans.cs.princeton.edu/teaching/spring2026_empirical_methods.html). Its slides and reading list are open. The sessions on experiments and benchmarks are good starting points for planning an NLP evaluation.
+
+    **NLP courses and software**
 
     - [Natural Language Processing (NDAK18000U)](https://kurser.ku.dk/course/ndak18000u)
     - [Advanced Topics in Natural Language Processing (NDAK19001U)](https://kurser.ku.dk/course/ndak19001u)

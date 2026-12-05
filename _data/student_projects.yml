@@ -118,7 +118,7 @@
 
     [XHAILe project](https://di.ku.dk/english/research/research-projects/xhaile/) · [Chalkidis et al. (2026), Hybrid AI for Explainable and Accurate Conversational Agents in eGovernment](https://arxiv.org/abs/2608.01346)
 - id: legal-textbook-genre
-  title: What makes a legal textbook chapter read like a textbook?
+  title: What characterises the legal textbook as a genre?
   status: open
   levels:
   - BSc project
@@ -126,19 +126,21 @@
   topics:
   - Law
   - Genre analysis
-  question: When a textbook, a casebook and a scholarly article discuss the same legal rule, how do they use cases and examples to explain it to their readers?
+  question: Which features do EU law textbooks share, and how does the treatment of the same topic change with the book’s intended reader?
   description: |-
+    Johan Lindholm raised this question in our ALIKE discussions. EU law textbooks often cover similar ground in their tables of contents. Yet an introduction for a reader new to law might explain a Treaty provision through one landmark judgment. A specialist text might assume the reader knows the provision and trace its interpretation across a series of cases. Can we characterise what these books have in common and where they differ?
+
     **BSc project**
 
-    Choose one topic in EU law and compare a small set of textbook passages with casebook passages or articles on the same topic. Mark where each passage defines a concept, states a rule, interprets a judgment, works through an example or asks the reader to apply the rule. Compare the order of these moves. For example, does the author explain the rule before introducing a case, or ask the reader to infer the rule from the judgment?
+    Choose one EU law topic covered by several books written for different readers. Compare their tables of contents, then read the passages on that topic side by side. What does each author assume the reader knows? Which concepts get explained? Which authorities are cited, and when does an author work through a judgment in detail? Use examples to test whether the books form distinct groups or vary along a continuum.
 
     **MSc extension**
 
-    Develop an annotation guide, check how consistently two readers can apply it, and use it to compare human-written and model-generated textbook passages on matched topics. Examine which teaching moves the model reproduces, where it misuses them and whether the pattern holds on a second topic.
+    Test whether the features you identify hold across authors and topics. One application is to evaluate generated passages for a particular reader. For example, compare two accounts of the same provision against what your analysis suggests a first-year law student and an experienced practitioner would each need.
 
     **Deliverable**
 
-    An annotated sample, a reproducible comparison and an analysis of passages that are hard to classify. We will agree on texts you can access and on the scope before the project starts.
+    A documented comparison of the books and an annotated sample of matched passages, including examples that challenge your account of the genre. We will agree on accessible texts and scope before the project starts.
 
     **Potential co-supervision**
 
